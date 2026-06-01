@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raças | PetPaw</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="module" src="../js/pages/racas.js"></script>
+  </head>
+  <body class="paw-bg">
+
+    <div id="layout-root"></div>
+
+    <main class="lg:ml-64 pt-16 lg:pt-0 min-h-screen">
+      <div class="max-w-6xl mx-auto px-4 py-8">
+
+        <!-- Header -->
+        <div class="mb-8">
+          <h1 class="page-title">Biblioteca de Raças 📚</h1>
+          <p class="text-bark-500 text-sm mt-1">Dados fornecidos pela TheDogAPI — explore mais de 170 raças.</p>
+        </div>
+
+        <!-- Filtros -->
+        <div class="card mb-6 flex flex-col sm:flex-row gap-3">
+          <input id="busca-raca" type="search" class="input flex-1" placeholder="Buscar raça..." />
+          <select id="filtro-grupo" class="input sm:w-64">
+            <option value="">Todos os grupos</option>
+          </select>
+        </div>
+
+        <!-- Grid -->
+        <div id="lista-racas" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+          <!-- Skeletons -->
+          <div class="skeleton h-56 rounded-4xl"></div>
+          <div class="skeleton h-56 rounded-4xl"></div>
+          <div class="skeleton h-56 rounded-4xl"></div>
+          <div class="skeleton h-56 rounded-4xl"></div>
+          <div class="skeleton h-56 rounded-4xl"></div>
+          <div class="skeleton h-56 rounded-4xl"></div>
+          <div class="skeleton h-56 rounded-4xl"></div>
+          <div class="skeleton h-56 rounded-4xl"></div>
+        </div>
+
+        <!-- Paginação -->
+        <div id="paginacao-racas" class="flex items-center justify-center gap-3 mt-8 hidden">
+          <button id="btn-anterior-racas" class="btn-secondary text-sm">← Anterior</button>
+          <span id="info-pagina-racas" class="text-sm text-bark-500"></span>
+          <button id="btn-proxima-racas" class="btn-secondary text-sm">Próxima →</button>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Modal detalhe da raça -->
+    <div id="modal-raca" class="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4 hidden">
+      <div class="bg-white rounded-4xl w-full max-w-lg p-6 shadow-xl max-h-[90vh] overflow-y-auto">
+        <div class="flex items-center justify-between mb-5">
+          <h2 id="modal-raca-nome" class="font-display text-2xl font-bold text-bark-900"></h2>
+          <button id="fechar-modal-raca" class="p-2 hover:bg-bark-50 rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-bark-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="modal-raca-conteudo"></div>
+      </div>
+    </div>
+
+  </body>
+</html>

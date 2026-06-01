@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #d97b18;
+    --color-primary-dark: #b85f10;
+    --color-bg: #fdf6ee;
+    --color-surface: #ffffff;
+    --color-text: #3d2d23;
+    --color-muted: #8f6f48;
+    --color-border: #ede7db;
+  }
+
+  body {
+    @apply bg-paw-50 text-bark-900 font-body;
+    min-height: 100vh;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-paw-500 hover:bg-paw-600 text-white font-medium px-5 py-2.5 rounded-2xl transition-all duration-200 shadow-sm hover:shadow-md active:scale-95 inline-flex items-center gap-2;
+  }
+
+  .btn-secondary {
+    @apply bg-bark-100 hover:bg-bark-200 text-bark-800 font-medium px-5 py-2.5 rounded-2xl transition-all duration-200 inline-flex items-center gap-2;
+  }
+
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white font-medium px-5 py-2.5 rounded-2xl transition-all duration-200 inline-flex items-center gap-2;
+  }
+
+  .input {
+    @apply w-full border border-bark-200 rounded-2xl px-4 py-2.5 text-bark-900 bg-white placeholder-bark-400 focus:outline-none focus:ring-2 focus:ring-paw-400 focus:border-transparent transition-all duration-200;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-bark-700 mb-1.5;
+  }
+
+  .card {
+    @apply bg-white rounded-4xl shadow-sm border border-bark-100 p-6;
+  }
+
+  .page-title {
+    @apply font-display text-3xl font-bold text-bark-900;
+  }
+
+  .nav-link {
+    @apply flex items-center gap-3 px-4 py-2.5 rounded-2xl text-bark-600 hover:bg-paw-50 hover:text-paw-600 transition-all duration-200 font-medium;
+  }
+
+  .nav-link.active {
+    @apply bg-paw-100 text-paw-700;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+}
+
+/* Paw print decorative background */
+.paw-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d97b18' fill-opacity='0.04'%3E%3Ccircle cx='10' cy='10' r='4'/%3E%3Ccircle cx='20' cy='6' r='3'/%3E%3Ccircle cx='4' cy='20' r='3'/%3E%3Cellipse cx='12' cy='24' rx='7' ry='9'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Card hover lift */
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-md;
+}
+
+/* Skeleton loading */
+.skeleton {
+  @apply animate-pulse bg-bark-100 rounded-2xl;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply bg-bark-200 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-bark-300; }

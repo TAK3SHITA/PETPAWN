@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Início | PetPaw</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="module" src="../js/pages/inicio.js"></script>
+  </head>
+  <body class="paw-bg">
+
+    <div id="layout-root"></div>
+
+    <main class="lg:ml-64 pt-16 lg:pt-0 min-h-screen">
+      <div class="max-w-5xl mx-auto px-4 py-8">
+
+        <!-- Hero welcome -->
+        <div class="card mb-8 bg-gradient-to-br from-paw-500 to-paw-700 text-white border-0 overflow-hidden relative">
+          <div class="absolute right-0 top-0 text-8xl opacity-20 select-none leading-none -mt-2">🐕</div>
+          <p class="text-paw-100 text-sm font-medium mb-1">Olá,</p>
+          <h1 class="font-display text-3xl font-bold mb-2" id="welcome-nome">Carregando...</h1>
+          <p class="text-paw-100 text-sm">Gerencie seus pets com carinho aqui no PetPaw.</p>
+        </div>
+
+        <!-- Stats cards -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+          <div class="card text-center card-hover">
+            <div class="text-3xl mb-2">🐶</div>
+            <div class="text-2xl font-display font-bold text-bark-900" id="stat-total-pets">—</div>
+            <div class="text-xs text-bark-500 mt-1">Pets cadastrados</div>
+          </div>
+          <div class="card text-center card-hover">
+            <div class="text-3xl mb-2">💉</div>
+            <div class="text-2xl font-display font-bold text-bark-900" id="stat-vacinas">—</div>
+            <div class="text-xs text-bark-500 mt-1">Vacinas registradas</div>
+          </div>
+          <div id="card-proximas" class="card text-center card-hover transition-colors">
+            <div class="text-3xl mb-2">⏰</div>
+            <div class="text-2xl font-display font-bold text-bark-900" id="stat-proximas">—</div>
+            <div class="text-xs text-bark-500 mt-1" id="stat-proximas-label">Próximas doses</div>
+          </div>
+          <div class="card text-center card-hover">
+            <div class="text-3xl mb-2">📚</div>
+            <div class="text-2xl font-display font-bold text-bark-900" id="stat-racas">—</div>
+            <div class="text-xs text-bark-500 mt-1">Raças na biblioteca</div>
+          </div>
+        </div>
+
+        <!-- Atalhos rápidos -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+          <a href="../pages/pets.html" class="card card-hover flex items-center gap-4 group">
+            <div class="w-12 h-12 bg-paw-100 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-paw-200 transition-colors">🐾</div>
+            <div>
+              <p class="font-semibold text-bark-800 text-sm">Meus Pets</p>
+              <p class="text-xs text-bark-500">Adicionar ou editar pets</p>
+            </div>
+          </a>
+          <a href="../pages/vacinas.html" class="card card-hover flex items-center gap-4 group">
+            <div class="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-green-200 transition-colors">💉</div>
+            <div>
+              <p class="font-semibold text-bark-800 text-sm">Vacinas</p>
+              <p class="text-xs text-bark-500">Carteirinha de vacinação</p>
+            </div>
+          </a>
+          <a href="../pages/racas.html" class="card card-hover flex items-center gap-4 group">
+            <div class="w-12 h-12 bg-blue-100 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-blue-200 transition-colors">📚</div>
+            <div>
+              <p class="font-semibold text-bark-800 text-sm">Raças</p>
+              <p class="text-xs text-bark-500">Biblioteca de raças</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Últimos pets -->
+        <div class="card">
+          <div class="flex items-center justify-between mb-5">
+            <h2 class="font-display text-xl font-bold text-bark-900">Últimos pets</h2>
+            <a href="../pages/pets.html" class="text-sm text-paw-600 hover:text-paw-700 font-medium">Ver todos →</a>
+          </div>
+          <div id="lista-pets-recentes">
+            <div class="skeleton h-16 mb-3 rounded-2xl"></div>
+            <div class="skeleton h-16 mb-3 rounded-2xl"></div>
+            <div class="skeleton h-16 rounded-2xl"></div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </body>
+</html>

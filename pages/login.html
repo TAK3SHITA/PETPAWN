@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | PetPaw</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="module" src="../js/pages/login.js"></script>
+  </head>
+  <body class="paw-bg min-h-screen flex items-center justify-center px-4 py-12">
+
+    <div class="w-full max-w-md">
+      <!-- Card -->
+      <div class="card">
+        <!-- Header -->
+        <div class="text-center mb-8">
+          <div class="inline-flex items-center justify-center w-16 h-16 bg-paw-500 rounded-3xl text-3xl mb-4 shadow-lg shadow-paw-200">🐾</div>
+          <h1 class="font-display text-3xl font-bold text-bark-900">PetPaw</h1>
+          <p class="text-bark-500 mt-1 text-sm">Bem-vindo de volta! Faça login para continuar.</p>
+        </div>
+
+        <!-- Form -->
+        <form id="form-login" class="space-y-4">
+          <div>
+            <label for="email" class="label">E-mail</label>
+            <input id="email" type="email" name="email" class="input" placeholder="seu@email.com" autocomplete="email" required />
+          </div>
+
+          <div>
+            <label for="senha" class="label">Senha</label>
+            <input id="senha" type="password" name="senha" class="input" placeholder="••••••••" autocomplete="current-password" required />
+          </div>
+
+          <button type="submit" id="btn-entrar" class="btn-primary w-full justify-center mt-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/></svg>
+            Entrar
+          </button>
+        </form>
+
+        <!-- Register link -->
+        <p class="text-center text-sm text-bark-500 mt-6">
+          Não tem conta?
+          <button id="btn-mostrar-cadastro" class="text-paw-600 hover:text-paw-700 font-medium underline underline-offset-2">Cadastre-se</button>
+        </p>
+      </div>
+
+      <!-- Register card (hidden by default) -->
+      <div id="painel-cadastro" class="card mt-4 hidden">
+        <h2 class="font-display text-xl font-bold text-bark-900 mb-4">Criar conta</h2>
+        <form id="form-cadastro" class="space-y-4">
+          <div>
+            <label for="nome-cadastro" class="label">Nome</label>
+            <input id="nome-cadastro" type="text" class="input" placeholder="Seu nome" required />
+          </div>
+          <div>
+            <label for="email-cadastro" class="label">E-mail</label>
+            <input id="email-cadastro" type="email" class="input" placeholder="seu@email.com" required />
+          </div>
+          <div>
+            <label for="senha-cadastro" class="label">Senha</label>
+            <input id="senha-cadastro" type="password" class="input" placeholder="Mínimo 6 caracteres" required />
+          </div>
+          <button type="submit" class="btn-primary w-full justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+            Criar conta
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </body>
+</html>
