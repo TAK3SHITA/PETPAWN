@@ -1,0 +1,1 @@
+import"./supabase-BqK3nvqU.js";import{g as i}from"./auth-Ck97xzS1.js";const o="/PETPAWN/";(async()=>await i()?window.location.href=`${o}pages/inicio.html`:window.location.href=`${o}pages/login.html`)();

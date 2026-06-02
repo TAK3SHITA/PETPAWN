@@ -1,0 +1,1 @@
+import{s as a}from"./supabase-BqK3nvqU.js";const n="/PETPAWN/";async function s(){const{error:t}=await a.auth.signOut();if(t)throw t;window.location.href=`${n}pages/login.html`}async function o(){const{data:{user:t}}=await a.auth.getUser();return t}async function i(){const t=await o();return t||(window.location.href=`${n}pages/login.html`,null)}export{o as g,s as l,i as v};
